@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "coco": {
+      "command": "node",
+      "args": ["C:\\Users\\Administrator\\.openclaw\\workspace\\mcp-coco\\index.js"],
+      "env": {}
+    }
+  }
+}

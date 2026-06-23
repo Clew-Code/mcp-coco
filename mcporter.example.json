@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "coco": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["C:\\Users\\Administrator\\.openclaw\\workspace\\mcp-coco\\index.js"]
+    },
+    "hermes": {
+      "type": "stdio",
+      "command": "hermes",
+      "args": ["mcp", "serve", "--accept-hooks"]
+    }
+  }
+}

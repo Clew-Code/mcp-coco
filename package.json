@@ -1,0 +1,16 @@
+{
+  "name": "mcp-coco",
+  "version": "1.0.0",
+  "description": "MCP bridge between OpenClaw and Hermes Agent",
+  "main": "index.js",
+  "bin": {
+    "mcp-coco": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "daemon": "node index.js --daemon",
+    "health": "node index.js --health"
+  },
+  "keywords": ["mcp", "hermes", "openclaw", "bridge"],
+  "license": "MIT"
+}
