@@ -1,0 +1,5 @@
+.sessions/
+.coco-daemon.pid
+.hermes-mcp.pid
+coco-daemon.log
+node_modules/
